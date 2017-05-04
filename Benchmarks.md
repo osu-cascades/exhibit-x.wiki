@@ -1,6 +1,21 @@
+Configuration notes: (eg straight build, Processing version, etc.)
 
-| Tables        | Are           | Cool  |
+| Program       | Runs?         | FPS   | Notes  |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| TODO          | Y/N           | nn    |
+| TODO          | Y/N           | nn    |
+| TODO          | Y/N           | nn    |
+| TODO          | Y/N           | nn    |
+| TODO          | Y/N           | nn    |
+| TODO          | Y/N           | nn    |
+| TODO          | Y/N           | nn    |
+| TODO          | Y/N           | nn    |
+| TODO          | Y/N           | nn    |
+| TODO          | Y/N           | nn    |
+| TODO          | Y/N           | nn    |
+| TODO          | Y/N           | nn    |
+| TODO          | Y/N           | nn    |
+| TODO          | Y/N           | nn    |
+| TODO          | Y/N           | nn    |
+| TODO          | Y/N           | nn    |
+
