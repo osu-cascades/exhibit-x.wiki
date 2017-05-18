@@ -21,6 +21,22 @@ When the Screen comes up with the list of operating systems, select Raspian with
 
 Connect your Raspberry Pi to the internet. There are two options: there is an ethernet connection on the Pi to hardwire your Pi, there is also a wifi option. To use the wifi option, open up the selector in the top right corner of your toolbar and select your network.
 
+## Setting up VNC
+
+TODO
+
+## Processing
+
 Open a terminal window, run the following line. curl https://processing.org/download/install-arm.sh | sudo sh
 
 you are ready to play with processing on your Raspberry Pi!
+
+TODO: running processing
+TODO: cloning exhibit-x repo
+TODO: Run a sketch to test
+
+## OpenFrameworks
+
+TODO
+
+
