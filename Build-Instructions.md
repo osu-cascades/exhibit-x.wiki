@@ -29,7 +29,13 @@ TODO
 
 Open a terminal window, run the following line. curl https://processing.org/download/install-arm.sh | sudo sh
 
-you are ready to play with processing on your Raspberry Pi!
+You are ready to play with processing on your Raspberry Pi!
+
+###Getting exhibit-x for testing 
+
+Open a terminal 
+
+navigate to the [exhibit-x](https://github.com/osu-cascades/exhibit-x) Git Hub repo 
 
 TODO: running processing
 TODO: cloning exhibit-x repo
