@@ -31,7 +31,7 @@ Open a terminal window, run the following line. curl https://processing.org/down
 
 You are ready to play with processing on your Raspberry Pi!
 
-###Getting exhibit-x for testing 
+### Getting exhibit-x for testing 
 
 Open a terminal 
 
