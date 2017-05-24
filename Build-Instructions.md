@@ -33,9 +33,34 @@ You are ready to play with processing on your Raspberry Pi!
 
 ### Getting exhibit-x for testing 
 
-Open a terminal 
+Navigate to the [exhibit-x](https://github.com/osu-cascades/exhibit-x) GitHub repo.
+ 
+Click on the green clone or download button.
 
-navigate to the [exhibit-x](https://github.com/osu-cascades/exhibit-x) Git Hub repo 
+Copy that URL into your clipboard.
+
+On the Pi open a terminal window.
+
+Navigate to the folder, through the terminal, you wish to store your exhibit-x folder in.
+
+Type in the terminal, git clone then paste the URL you copied from the repo.
+
+This will copy the repo to the folder you are in.
+
+Open Processing select file, then open.
+
+Navigate to the exhibit-x and select the example sketch you wish to run.
+
+You may need to import some libraries depending on which sketch you selected.
+
+At the top of the sketch you will see some import statements.
+
+Simply go to you toolbar select sketch, import library, add library.
+
+Search for the name of the library you wish to add. Select that library and hit install.
+
+You are now ready to run the example, just hit the play button. 
+
 
 TODO: running processing
 TODO: cloning exhibit-x repo
