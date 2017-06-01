@@ -62,3 +62,21 @@ tar vxfz of_v0.9.8_linuxarmv6l_release.tar.gz -C openFrameworks --strip-componen
 
 Install necessary dependencies.   
 sudo ./install_dependencies.sh  
+
+Compile openFrameworks.    
+make Release -C /home/pi/openFrameworks/libs/openFrameworksCompiled/project
+
+### Compiling and running your first example
+
+There are many examples to choose from int the openFrameworks/examples folder. I would start off with a simple graphics example to make sure openFrameworks runs.
+
+#### For example:
+
+navigate to the chosen example folder.   
+cd /home/pi/openFrameworks/examples/graphics/polygonExample
+
+Compile the polygonExample.   
+make
+
+Run the polygonExample.   
+make run
