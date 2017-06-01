@@ -47,6 +47,12 @@ You are now ready to run the example, just hit the play button.
 
 ## OpenFrameworks
 
-TODO
+### This whole installation process can be done in a terminal window
+
+It is suggested that you update your software to the latest packages. To do so run these commands in a terminal window. sudo apt-get clean, sudo apt-get update, sudo apt-get upgrade.
+
+The next step is to download openFrameworks. In the command window execute, 
+wget http://openframeworks.cc/versions/v0.9.8/of_v0.9.8_linuxarmv6l_release.tar.gz
+
 
 
