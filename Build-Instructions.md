@@ -21,26 +21,25 @@ When the Screen comes up with the list of operating systems, select Raspian with
 
 Connect your Raspberry Pi to the internet. There are two options: there is an ethernet connection on the Pi to hardwire your Pi, there is also a wifi option. To use the wifi option, open up the selector in the top right corner of your toolbar and select your network.
 
-## Setting up VNC and/or SSH
-
-There are two possible ways of accessing your Raspberry Pi without a monitor.
-
-### VNC
-
-This first option is if you want a Graphic interface to work with your Pi. 
-
-#### On your Pi
+## Setting up VNC 
+ 
+### On your Pi
 
 The first step is to access your Pi's preferences. Then, select interfaces navigate to VNC and click enabled.
 
-You then want to open a terminal window and input the folowing commands to install realVNC
+You then want to open a terminal window and input the following commands to install realVNC:
+
 sudo apt-get update   
 sudo apt-get install realvnc-vnc-server     
-sudo apt-get install realvnc-vnc-viewer    
- 
+sudo apt-get install realvnc-vnc-viewer 
 
-### SSH
+Restart your Pi. There will now be a realVNC icon in the top right hand corner of your desktop. Click on the icon and write down the IP address, you will need it later when making the connection from your computer. 
 
+### On your Pc  
+
+Navigate to and download the [realVNC](https://www.realvnc.com/download/vnc/) viewer for your platform. Install and launch realVNC. A window with an input bar will appear. 
+
+Input the IP address that you saved from earlier and hit enter. The viewer will launch and ask for credentials. If you have not changed the defaults, the user will be pi and the password will be raspberry. The next time you launch the viewer all information will be saved.
 
 ## Processing
 
