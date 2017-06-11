@@ -21,7 +21,19 @@ When the Screen comes up with the list of operating systems, select Raspian with
 
 Connect your Raspberry Pi to the internet. There are two options: there is an ethernet connection on the Pi to hardwire your Pi, there is also a wifi option. To use the wifi option, open up the selector in the top right corner of your toolbar and select your network.
 
-## Setting up VNC
+## Setting up VNC and/or SSH
+
+There are two possible ways of accessing your Raspberry Pi without a monitor.
+
+### VNC
+
+This first option is if you want a Graphic interface to work with your Pi. 
+
+#### On your Pi
+
+The first step is to access your Pi's preferences. Then, select interfaces navigate to VNC and 
+
+### SSH
 
 TODO
 
