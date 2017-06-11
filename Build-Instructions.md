@@ -31,11 +31,16 @@ This first option is if you want a Graphic interface to work with your Pi.
 
 #### On your Pi
 
-The first step is to access your Pi's preferences. Then, select interfaces navigate to VNC and 
+The first step is to access your Pi's preferences. Then, select interfaces navigate to VNC and click enabled.
+
+You then want to open a terminal window and input the folowing commands to install realVNC
+sudo apt-get update   
+sudo apt-get install realvnc-vnc-server     
+sudo apt-get install realvnc-vnc-viewer    
+ 
 
 ### SSH
 
-TODO
 
 ## Processing
 
