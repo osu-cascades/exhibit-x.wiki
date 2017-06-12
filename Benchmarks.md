@@ -4,17 +4,5 @@ Configuration notes: (eg straight build, Processing version, etc.)
 | ------------- |:-------------:| -----:| ------:|
 | ofBubbleBenchmark| Yes          | 60 FPS    | 10 bubbles   |
 | ofBubbleBenchmark| Yes          | 60 FPS    | 100 bubbles   |
-| TODO          | Y/N           | nn    | TODO   |
-| TODO          | Y/N           | nn    | TODO   |
-| TODO          | Y/N           | nn    | TODO   |
-| TODO          | Y/N           | nn    | TODO   |
-| TODO          | Y/N           | nn    | TODO   |
-| TODO          | Y/N           | nn    | TODO   |
-| TODO          | Y/N           | nn    | TODO   |
-| TODO          | Y/N           | nn    | TODO   |
-| TODO          | Y/N           | nn    | TODO   |
-| TODO          | Y/N           | nn    | TODO   |
-| TODO          | Y/N           | nn    | TODO   |
-| TODO          | Y/N           | nn    | TODO   |
-| TODO          | Y/N           | nn    | TODO   |
-| TODO          | Y/N           | nn    | TODO   |
+| ofBubbleBenchmark| Yes          | 18 FPS    | 1000 bubbles   |
+
