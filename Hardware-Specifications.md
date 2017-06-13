@@ -24,7 +24,7 @@ Sony Exmor IMX219 Sensor Capable of 4K30, 1080P60, 720P180, 8MP Still
 3280 (H) x 2464 (V) Active Pixel Count   
 Maximum of 1080P30 and 8MP Stills in Raspberry Pi Board   
 
-[Official site](https://www.raspberrypi.org/products/camera-module-v2/) 
+Camera's [Official Page](https://www.raspberrypi.org/products/camera-module-v2/) 
   
 
 #### Keyboard
