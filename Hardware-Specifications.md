@@ -29,7 +29,13 @@ Camera's [Official Page](https://www.raspberrypi.org/products/camera-module-v2/)
 
 #### Keyboard
 
+[Logitech K400r](http://support.logitech.com/en_us/product/wireless-touch-keyboard-k400r/specs)
+
 #### Xbox Kinect
 
+Xbox 360 Kinect model 1414
+
 #### USB mini mic
+
+simple mini [microphone](http://www.dx.com/p/mi-305-the-world-s-smallest-usb-2-0-microphone-black-285812#.WT9oAHXyt0w)
 
