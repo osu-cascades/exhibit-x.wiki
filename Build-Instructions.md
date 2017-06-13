@@ -96,3 +96,7 @@ make
 
 Run the polygonExample.   
 make run
+
+## Raspberry Pi camera V2
+
+The camera works right out of the box with the Pi. To get it running go to the Raspberry Pi config, then interfaces and set the camera to enabled. If you want the camera to work with openFrameworks you will need a couple more steps. The camera does not work with the default openFrameworks library. You will need to install the [ofxRPiCameraVideoGrabber](https://github.com/jvcleave/ofxRPiCameraVideoGrabber). Add the download file to your addons folder then just add the name ofxRPiCameraVideoGrabber to you addons.make file and you are ready to use it in your project.
