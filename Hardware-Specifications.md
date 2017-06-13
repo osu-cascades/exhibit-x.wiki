@@ -1,18 +1,18 @@
 ### Raspberry Pi
-A 1.2GHz 64-bit quad-core ARMv8 CPU
-802.11n Wireless LAN
-Bluetooth 4.1
-Bluetooth Low Energy (BLE)
+A 1.2GHz 64-bit quad-core ARMv8 CPU   
+802.11n Wireless LAN   
+Bluetooth 4.1   
+Bluetooth Low Energy (BLE)    
 
-1GB RAM
-4 USB ports
-40 GPIO pins
-Full HDMI port
-Ethernet port
-Combined 3.5mm audio jack and composite video
-Camera interface (CSI)
-Display interface (DSI)
-Micro SD card slot (now push-pull rather than push-push)
-VideoCore IV 3D graphics core
+1GB RAM    
+4 USB ports   
+40 GPIO pins   
+Full HDMI port    
+Ethernet port    
+Combined 3.5mm audio jack and composite video    
+Camera interface (CSI)    
+Display interface (DSI)    
+Micro SD card slot (now push-pull rather than push-push)    
+VideoCore IV 3D graphics core    
 
 Specs are from the [Official Site](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/)
